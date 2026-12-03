@@ -223,6 +223,23 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
         image: "/dengo3dlab.webp",
       },
       {
+        id: 3,
+        title: "Mapa da Eficiência PE",
+        subtitle: "Análise de Gastos Públicos & IDEB (2019–2025)",
+        description:
+          "Dashboard interativo e análise estatística da eficiência dos gastos públicos em educação nos municípios de Pernambuco, cruzando despesas municipais (SICONFI), notas do IDEB (INEP) e dados populacionais (IBGE).",
+        highlights: [
+          "Cruzamento de dados públicos (SICONFI, INEP e IBGE) nos ciclos de 2019 a 2025",
+          "Matriz de eficiência com correlação de Pearson e Spearman e busca por município",
+          "Visualização interativa publicada para apoiar análise comparativa regional",
+        ],
+        tags: ["Python", "Jupyter", "Análise de Dados", "SICONFI / IDEB", "Dashboard"],
+        featured: true,
+        link: "https://mapa-eficiencia-pe.vercel.app/",
+        github: "https://github.com/leonardobrahim/mapa-eficiencia-pe",
+        image: "/mapa-eficiencia-pe.webp",
+      },
+      {
         id: 2,
         title: "Study App",
         subtitle: "Plataforma Full-stack de Organização Acadêmica",
@@ -242,26 +259,6 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
           password: "portfolio123",
         },
         image: "/study-app.webp",
-      },
-      {
-        id: 3,
-        title: "Rabisco App",
-        subtitle: "Rastreador de Hábitos Gamificado",
-        description:
-          "Aplicativo de desenvolvimento pessoal com sistema de missões diárias e rastreamento de hábitos em tempo real, contando com autenticação, whitelist de acesso e persistência via Supabase.",
-        highlights: [
-          "Sistema de missões diárias e gamificação de hábitos",
-          "Autenticação e controle de rotas com banco em tempo real no Supabase",
-        ],
-        tags: ["React", "Tailwind CSS", "Supabase", "Gamificação"],
-        featured: false,
-        link: "https://rabisco-app.pages.dev/",
-        github: "https://github.com/leonardobrahim/rabisco-app",
-        demoCredentials: {
-          email: "teste@teste.com",
-          password: "teste123",
-        },
-        image: "/rabisco-app.webp",
       },
       {
         id: 4,
@@ -494,6 +491,23 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
         image: "/dengo3dlab.webp",
       },
       {
+        id: 3,
+        title: "Mapa da Eficiência PE",
+        subtitle: "Public Spending & Education Efficiency (2019–2025)",
+        description:
+          "Interactive dashboard and statistical analysis of public education spending efficiency across Pernambuco municipalities, combining municipal expenditure (SICONFI), IDEB scores (INEP), and population data (IBGE).",
+        highlights: [
+          "Public dataset integration (SICONFI, INEP, and IBGE) across 2019–2025 cycles",
+          "Efficiency matrix with Pearson & Spearman correlations and municipality search",
+          "Published interactive dashboard supporting regional comparative analysis",
+        ],
+        tags: ["Python", "Jupyter", "Data Analysis", "SICONFI / IDEB", "Dashboard"],
+        featured: true,
+        link: "https://mapa-eficiencia-pe.vercel.app/",
+        github: "https://github.com/leonardobrahim/mapa-eficiencia-pe",
+        image: "/mapa-eficiencia-pe.webp",
+      },
+      {
         id: 2,
         title: "Study App",
         subtitle: "Full-stack Academic Organization Platform",
@@ -513,26 +527,6 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
           password: "portfolio123",
         },
         image: "/study-app.webp",
-      },
-      {
-        id: 3,
-        title: "Rabisco App",
-        subtitle: "Gamified Habit Tracker",
-        description:
-          "Personal growth web app featuring daily quests and real-time habit tracking, complete with authentication, access whitelist, and real-time database persistence on Supabase.",
-        highlights: [
-          "Daily mission system and habit gamification mechanics",
-          "Authentication and route protection backed by Supabase real-time DB",
-        ],
-        tags: ["React", "Tailwind CSS", "Supabase", "Gamification"],
-        featured: false,
-        link: "https://rabisco-app.pages.dev/",
-        github: "https://github.com/leonardobrahim/rabisco-app",
-        demoCredentials: {
-          email: "teste@teste.com",
-          password: "teste123",
-        },
-        image: "/rabisco-app.webp",
       },
       {
         id: 4,
