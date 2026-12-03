@@ -219,7 +219,7 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
         featured: true,
         link: "https://mapa-eficiencia-pe.vercel.app/",
         github: "https://github.com/leonardobrahim/mapa-eficiencia-pe",
-        image: "/mapa-eficiencia-pe.webp",
+        image: "/mapa-eficiencia-pe.webp?v=2",
       },
       {
         id: 2,
@@ -254,7 +254,7 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
         featured: true,
         link: "https://relatoriodegestao.seplag.pe.gov.br/",
         isPrivateRepo: true,
-        image: "/relatorio-seplag-rag.webp",
+        image: "/relatorio-seplag-rag.webp?v=2",
       },
       {
         id: 4,
@@ -488,7 +488,7 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
         featured: true,
         link: "https://mapa-eficiencia-pe.vercel.app/",
         github: "https://github.com/leonardobrahim/mapa-eficiencia-pe",
-        image: "/mapa-eficiencia-pe.webp",
+        image: "/mapa-eficiencia-pe.webp?v=2",
       },
       {
         id: 2,
@@ -523,7 +523,7 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
         featured: true,
         link: "https://relatoriodegestao.seplag.pe.gov.br/",
         isPrivateRepo: true,
-        image: "/relatorio-seplag-rag.webp",
+        image: "/relatorio-seplag-rag.webp?v=2",
       },
       {
         id: 4,
