@@ -206,6 +206,23 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
     projects: [
       {
         id: 1,
+        title: "Mapa da Eficiência PE",
+        subtitle: "Análise de Gastos Públicos & IDEB (2019–2025)",
+        description:
+          "Dashboard interativo e análise estatística da eficiência dos gastos públicos em educação nos municípios de Pernambuco, cruzando despesas municipais (SICONFI), notas do IDEB (INEP) e dados populacionais (IBGE).",
+        highlights: [
+          "Pipeline ETL em Python, modelagem relacional em MySQL e análise exploratória (2019–2025)",
+          "Matriz de eficiência com correlação de Pearson e Spearman e busca por município",
+          "Visualização interativa em React/TypeScript publicada para análise comparativa regional",
+        ],
+        tags: ["Python", "MySQL", "React", "TypeScript", "Análise de Dados", "SICONFI / IDEB"],
+        featured: true,
+        link: "https://mapa-eficiencia-pe.vercel.app/",
+        github: "https://github.com/leonardobrahim/mapa-eficiencia-pe",
+        image: "/mapa-eficiencia-pe.webp",
+      },
+      {
+        id: 2,
         title: "Dengo 3D Lab",
         subtitle: "E-commerce & ERP para Impressão 3D",
         description:
@@ -224,23 +241,23 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
       },
       {
         id: 3,
-        title: "Mapa da Eficiência PE",
-        subtitle: "Análise de Gastos Públicos & IDEB (2019–2025)",
+        title: "Relatório de Gestão Social (RAG)",
+        subtitle: "Portal Oficial de Prestação de Contas · SEPLAG-PE",
         description:
-          "Dashboard interativo e análise estatística da eficiência dos gastos públicos em educação nos municípios de Pernambuco, cruzando despesas municipais (SICONFI), notas do IDEB (INEP) e dados populacionais (IBGE).",
+          "Desenvolvimento front-end durante estágio na SEPLAG-PE para o portal oficial do Relatório de Ação de Governo / Gestão Social do Estado de Pernambuco, estruturando a apresentação pública de entregas e indicadores governamentais.",
         highlights: [
-          "Cruzamento de dados públicos (SICONFI, INEP e IBGE) nos ciclos de 2019 a 2025",
-          "Matriz de eficiência com correlação de Pearson e Spearman e busca por município",
-          "Visualização interativa publicada para apoiar análise comparativa regional",
+          "Participação no desenvolvimento front-end da aplicação publicada em produção no governo estadual",
+          "Interfaces web responsivas para consulta pública de entregas e resultados de gestão",
+          "Organização visual de indicadores e relatórios quadrimestrais de políticas públicas",
         ],
-        tags: ["Python", "Jupyter", "Análise de Dados", "SICONFI / IDEB", "Dashboard"],
+        tags: ["React", "TypeScript", "Front-end", "Setor Público", "SEPLAG-PE"],
         featured: true,
-        link: "https://mapa-eficiencia-pe.vercel.app/",
-        github: "https://github.com/leonardobrahim/mapa-eficiencia-pe",
-        image: "/mapa-eficiencia-pe.webp",
+        link: "https://relatoriodegestao.seplag.pe.gov.br/",
+        isPrivateRepo: true,
+        image: "/relatorio-seplag-rag.webp",
       },
       {
-        id: 2,
+        id: 4,
         title: "Study App",
         subtitle: "Plataforma Full-stack de Organização Acadêmica",
         description:
@@ -259,22 +276,6 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
           password: "portfolio123",
         },
         image: "/study-app.webp",
-      },
-      {
-        id: 4,
-        title: "Lumina Store",
-        subtitle: "E-commerce Moderno com Checkout Stripe",
-        description:
-          "Plataforma completa de vendas online com carrinho, fluxo de checkout integrado e painel administrativo, desenvolvida com foco em conversão e experiência do usuário.",
-        highlights: [
-          "Carrinho dinâmico, gerenciamento de estado e integração de pagamento com Stripe",
-          "Painel administrativo para gestão de catálogo",
-        ],
-        tags: ["React", "Node.js", "Stripe", "E-commerce"],
-        featured: false,
-        link: "https://lumina-store-mu.vercel.app/#/",
-        github: "https://github.com/leonardobrahim/lumina-store",
-        image: "/lumina-store.webp",
       },
     ],
   },
@@ -474,6 +475,23 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
     projects: [
       {
         id: 1,
+        title: "Mapa da Eficiência PE",
+        subtitle: "Public Spending & Education Efficiency (2019–2025)",
+        description:
+          "Interactive dashboard and statistical analysis of public education spending efficiency across Pernambuco municipalities, combining municipal expenditure (SICONFI), IDEB scores (INEP), and population data (IBGE).",
+        highlights: [
+          "End-to-end Python ETL pipeline, MySQL relational modeling, and exploratory analysis (2019–2025)",
+          "Efficiency matrix with Pearson & Spearman correlations and municipality search",
+          "Published React/TypeScript dashboard supporting regional comparative analysis",
+        ],
+        tags: ["Python", "MySQL", "React", "TypeScript", "Data Analysis", "SICONFI / IDEB"],
+        featured: true,
+        link: "https://mapa-eficiencia-pe.vercel.app/",
+        github: "https://github.com/leonardobrahim/mapa-eficiencia-pe",
+        image: "/mapa-eficiencia-pe.webp",
+      },
+      {
+        id: 2,
         title: "Dengo 3D Lab",
         subtitle: "3D Printing E-commerce & ERP Platform",
         description:
@@ -492,23 +510,23 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
       },
       {
         id: 3,
-        title: "Mapa da Eficiência PE",
-        subtitle: "Public Spending & Education Efficiency (2019–2025)",
+        title: "Social Management Report (RAG)",
+        subtitle: "Official State Accountability Portal · SEPLAG-PE",
         description:
-          "Interactive dashboard and statistical analysis of public education spending efficiency across Pernambuco municipalities, combining municipal expenditure (SICONFI), IDEB scores (INEP), and population data (IBGE).",
+          "Front-end development during my internship at SEPLAG-PE for the official Government Action / Social Management Report portal of the State of Pernambuco, presenting public-policy deliveries and government indicators.",
         highlights: [
-          "Public dataset integration (SICONFI, INEP, and IBGE) across 2019–2025 cycles",
-          "Efficiency matrix with Pearson & Spearman correlations and municipality search",
-          "Published interactive dashboard supporting regional comparative analysis",
+          "Contributed to the front-end development of a production portal for the state government",
+          "Built responsive web interfaces for public consultation of management results and deliveries",
+          "Structured visual presentation of four-month public policy reports and indicators",
         ],
-        tags: ["Python", "Jupyter", "Data Analysis", "SICONFI / IDEB", "Dashboard"],
+        tags: ["React", "TypeScript", "Front-end", "GovTech", "SEPLAG-PE"],
         featured: true,
-        link: "https://mapa-eficiencia-pe.vercel.app/",
-        github: "https://github.com/leonardobrahim/mapa-eficiencia-pe",
-        image: "/mapa-eficiencia-pe.webp",
+        link: "https://relatoriodegestao.seplag.pe.gov.br/",
+        isPrivateRepo: true,
+        image: "/relatorio-seplag-rag.webp",
       },
       {
-        id: 2,
+        id: 4,
         title: "Study App",
         subtitle: "Full-stack Academic Organization Platform",
         description:
@@ -527,22 +545,6 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
           password: "portfolio123",
         },
         image: "/study-app.webp",
-      },
-      {
-        id: 4,
-        title: "Lumina Store",
-        subtitle: "Modern E-commerce with Stripe Checkout",
-        description:
-          "Complete online store with shopping cart, integrated checkout flow, and admin dashboard, designed around conversion and smooth user experience.",
-        highlights: [
-          "Dynamic cart, state management, and Stripe payment integration",
-          "Admin dashboard for product catalog management",
-        ],
-        tags: ["React", "Node.js", "Stripe", "E-commerce"],
-        featured: false,
-        link: "https://lumina-store-mu.vercel.app/#/",
-        github: "https://github.com/leonardobrahim/lumina-store",
-        image: "/lumina-store.webp",
       },
     ],
   },
