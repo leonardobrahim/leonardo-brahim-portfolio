@@ -222,6 +222,28 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
         image: "/mapa-eficiencia-pe.webp?v=2",
       },
       {
+        id: 4,
+        title: "UniTrilha",
+        subtitle: "Copiloto Completo de Semestre Acadêmico",
+        description:
+          "Plataforma full-stack (FastAPI + React/TypeScript) com camada dedicada de services/, design system próprio, timer global persistente, revisão espaçada automática, calculadora de notas e heatmap de consistência em produção com PostgreSQL Serverless (Neon).",
+        highlights: [
+          "Backend FastAPI em camadas (services/), PostgreSQL Serverless (Neon), Alembic e autenticação JWT",
+          "Timer global persistente (TimerContext + Mini Player), fila acionável e atalho Ctrl + K",
+          "Revisão espaçada automática (1–30 dias por dificuldade), calculadora ponderada de notas e heatmap de 90 dias",
+          "Importação de ementas em lote e exportação de calendário em .ics, .csv e .pdf",
+        ],
+        tags: ["React", "TypeScript", "FastAPI", "PostgreSQL", "Neon", "JWT"],
+        featured: true,
+        link: "https://study-platform-wheat.vercel.app/",
+        github: "https://github.com/leonardobrahim/study-platform",
+        demoCredentials: {
+          email: "portfolio@teste.com",
+          password: "portfolio123",
+        },
+        image: "/unitrilha.webp",
+      },
+      {
         id: 2,
         title: "Dengo 3D Lab",
         subtitle: "E-commerce & ERP para Impressão 3D",
@@ -255,27 +277,6 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
         link: "https://relatoriodegestao.seplag.pe.gov.br/",
         isPrivateRepo: true,
         image: "/relatorio-seplag-rag.webp?v=2",
-      },
-      {
-        id: 4,
-        title: "Study App",
-        subtitle: "Plataforma Full-stack de Organização Acadêmica",
-        description:
-          "Plataforma web full-stack para organizar semestres, disciplinas, tarefas, avaliações e sessões de estudo, com API REST em Python/FastAPI, SQLAlchemy, Alembic, autenticação JWT e dashboard de progresso em Recharts.",
-        highlights: [
-          "API REST estruturada em Python/FastAPI com SQLAlchemy e migrações via Alembic",
-          "Autenticação segura com JWT e persistência em banco PostgreSQL",
-          "Flashcards, quizzes e dashboard interativo de progresso em Recharts",
-        ],
-        tags: ["React", "TypeScript", "Vite", "FastAPI", "PostgreSQL", "JWT"],
-        featured: true,
-        link: "https://study-platform-wheat.vercel.app/",
-        github: "https://github.com/leonardobrahim/study-platform",
-        demoCredentials: {
-          email: "portfolio@teste.com",
-          password: "portfolio123",
-        },
-        image: "/study-app.webp",
       },
     ],
   },
@@ -491,6 +492,28 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
         image: "/mapa-eficiencia-pe.webp?v=2",
       },
       {
+        id: 4,
+        title: "UniTrilha",
+        subtitle: "Full-stack Academic Semester Copilot",
+        description:
+          "Full-stack platform (FastAPI + React/TypeScript) built with a dedicated services/ layer, custom UI design system, persistent global focus timer, automatic spaced repetition, weighted grade calculator, and consistency heatmap on Serverless PostgreSQL (Neon).",
+        highlights: [
+          "Layered FastAPI backend (services/), Serverless PostgreSQL (Neon), Alembic, and JWT auth",
+          "Persistent global timer (TimerContext + Mini Player), actionable priority queue, and Ctrl + K shortcut",
+          "Automatic spaced repetition (1–30 days by difficulty), weighted grade calculator, and 90-day heatmap",
+          "Batch syllabus import and calendar/schedule exports in .ics, .csv, and .pdf",
+        ],
+        tags: ["React", "TypeScript", "FastAPI", "PostgreSQL", "Neon", "JWT"],
+        featured: true,
+        link: "https://study-platform-wheat.vercel.app/",
+        github: "https://github.com/leonardobrahim/study-platform",
+        demoCredentials: {
+          email: "portfolio@teste.com",
+          password: "portfolio123",
+        },
+        image: "/unitrilha.webp",
+      },
+      {
         id: 2,
         title: "Dengo 3D Lab",
         subtitle: "3D Printing E-commerce & ERP Platform",
@@ -524,27 +547,6 @@ export const PORTFOLIO_CONTENT: Record<Locale, LocalizedContent> = {
         link: "https://relatoriodegestao.seplag.pe.gov.br/",
         isPrivateRepo: true,
         image: "/relatorio-seplag-rag.webp?v=2",
-      },
-      {
-        id: 4,
-        title: "Study App",
-        subtitle: "Full-stack Academic Organization Platform",
-        description:
-          "Full-stack web platform to organize semesters, courses, tasks, exams, and study sessions, built with a Python/FastAPI REST API, SQLAlchemy, Alembic, JWT authentication, and a Recharts progress dashboard.",
-        highlights: [
-          "REST API built in Python/FastAPI with SQLAlchemy ORM and Alembic migrations",
-          "Secure JWT authentication backed by PostgreSQL persistence",
-          "Flashcards, quizzes, and interactive progress analytics in Recharts",
-        ],
-        tags: ["React", "TypeScript", "Vite", "FastAPI", "PostgreSQL", "JWT"],
-        featured: true,
-        link: "https://study-platform-wheat.vercel.app/",
-        github: "https://github.com/leonardobrahim/study-platform",
-        demoCredentials: {
-          email: "portfolio@teste.com",
-          password: "portfolio123",
-        },
-        image: "/study-app.webp",
       },
     ],
   },

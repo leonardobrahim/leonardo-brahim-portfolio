@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   ArrowUpRight,
   Copy,
@@ -231,13 +232,14 @@ const Projects: React.FC<ProjectsProps> = ({ projects, copy, onCopy }) => {
       </div>
 
       {/* Project Detail Modal */}
-      {selectedProject && (
-        <div
-          className="fixed inset-0 z-[90] flex items-center justify-center p-4"
-          role="dialog"
-          aria-modal="true"
-          aria-label={selectedProject.title}
-        >
+      {selectedProject &&
+        createPortal(
+          <div
+            className="fixed inset-0 z-[90] flex items-center justify-center p-4"
+            role="dialog"
+            aria-modal="true"
+            aria-label={selectedProject.title}
+          >
           <div
             onClick={() => setSelectedId(null)}
             className="fixed inset-0 bg-black/75 backdrop-blur-sm"
@@ -375,8 +377,9 @@ const Projects: React.FC<ProjectsProps> = ({ projects, copy, onCopy }) => {
               </div>
             </div>
           </div>
-        </div>
-      )}
+        </div>,
+          document.body
+        )}
     </section>
   );
 };
