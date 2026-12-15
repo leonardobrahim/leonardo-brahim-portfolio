@@ -1,11 +1,12 @@
 import React, { useEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
 
 const INTERACTIVE_SELECTOR =
   'a[href], button:not([disabled]), summary, select:not([disabled]), label[for], [role="button"]:not([aria-disabled="true"]), [role="link"], [role="tab"]:not([aria-disabled="true"])';
 
 const TEXT_INPUT_SELECTOR = 'input, textarea, [contenteditable="true"]';
 
-const TAU_MS = 85;
+const TAU_MS = 100;
 const SETTLE_PX = 0.4;
 
 const CustomCursor: React.FC = () => {
@@ -157,7 +158,9 @@ const CustomCursor: React.FC = () => {
     };
   }, []);
 
-  return (
+  if (typeof document === 'undefined') return null;
+
+  return createPortal(
     <div
       ref={rootRef}
       aria-hidden="true"
@@ -172,7 +175,8 @@ const CustomCursor: React.FC = () => {
 
       {/* Instant Center Dot */}
       <div ref={dotRef} className="custom-cursor__dot" />
-    </div>
+    </div>,
+    document.body
   );
 };
 

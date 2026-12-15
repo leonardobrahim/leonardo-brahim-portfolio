@@ -113,10 +113,10 @@
   position: fixed;
   top: 0;
   left: 0;
-  width: 6px;
-  height: 6px;
-  margin-left: -3px;
-  margin-top: -3px;
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  margin-top: -4.5px;
   border-radius: 9999px;
   background-color: #ff6363;
   box-shadow: 0 0 10px rgba(255, 99, 99, 0.75);
